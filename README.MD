@@ -85,16 +85,16 @@ In higher dimensions, it is called a hyperplane.
 
 The mathematical representation of a hyperplane is:
 
-\[
+$$[
 w^Tx+b=0
-\]
+]$$
 
 Where:
 
-- \(w\) represents the weight vector.
-- \(x\) represents the input features.
-- \(b\) represents the bias.
-- \(w^Tx\) represents the dot product.
+- $$(w)$$represents the weight vector.
+- $$(x)$$represents the input features.
+- $$(b)$$ represents the bias.
+- $$(w^Tx)$$ represents the dot product.
 
 The model uses this boundary to determine which side of the boundary a sample falls on.
 
@@ -126,15 +126,15 @@ It assumes that the data can be separated without classification errors.
 
 Its optimization objective is:
 
-\[
+$$[
 \min_{w,b}\frac{1}{2}\|w\|^2
-\]
+]$$
 
 Subject to:
 
-\[
+$$[
 y_i(w^Tx_i+b)\geq1
-\]
+]$$
 
 Hard-margin SVM is sensitive to data that cannot be cleanly separated and to outliers.
 
